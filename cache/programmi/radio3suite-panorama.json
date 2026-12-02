@@ -1664,20 +1664,15 @@
     "date": "2025-12-02T19:38:00.000Z",
     "resolvedAt": 1796067990381
   },
-  "ContentItem-d8ff9e4c-ee86-4f35-9beb-1ee4778f77c7": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/27967174_1800.mp3",
-    "date": "2025-12-01T19:36:00.000Z",
-    "resolvedAt": 1796067990926
-  },
   "ContentItem-6706b34a-7044-4db7-a146-b983acf6f492": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30743221_1800.mp3",
     "date": "2026-11-02T19:44:00.000Z",
     "resolvedAt": 1796081047789
   },
   "ContentItem-cab7ff53-cca5-4660-856f-d06f0c8d536e": {
-    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30751909_1800.mp3",
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30751909_1800.mp3",
     "date": "2026-11-03T20:06:00.000Z",
-    "resolvedAt": 1794952527229
+    "resolvedAt": 1796181552327
   },
   "ContentItem-d2036b2b-230a-49bf-bd17-e1fc429165fe": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30761232_1800.mp3",
@@ -1745,9 +1740,9 @@
     "resolvedAt": 1796081045752
   },
   "ContentItem-d31ef073-0d77-4b0e-99eb-b8ccdfa3f57b": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30867811_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30867811_1800.mp3",
     "date": "2026-11-17T19:37:00.000Z",
-    "resolvedAt": 1794952526245
+    "resolvedAt": 1796181551328
   },
   "ContentItem-05899638-5e5c-458e-a2a4-ebf1c37d5a04": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30876289_1800.mp3",
@@ -1808,5 +1803,10 @@
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30973483_1800.mp3",
     "date": "2026-11-30T19:40:00.000Z",
     "resolvedAt": 1796081044867
+  },
+  "ContentItem-edfc578a-e5a6-4fb1-9dd6-c73eed2f8f7a": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30982496_1800.mp3",
+    "date": "2026-12-01T19:37:00.000Z",
+    "resolvedAt": 1796181550316
   }
 }
