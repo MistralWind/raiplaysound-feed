@@ -914,11 +914,6 @@
     "date": "2025-12-09T09:10:00.000Z",
     "resolvedAt": 1790954044026
   },
-  "ContentItem-95f757d4-b1d2-4618-accb-670f9e67f33d": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/28020745_1800.mp4",
-    "date": "2025-12-08T09:03:00.000Z",
-    "resolvedAt": 1790954045970
-  },
   "ContentItem-93423c92-08cf-4c51-b2aa-1c6c7f2d4708": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/30183227_1800.mp4",
     "date": "2026-08-24T08:19:00.000Z",
@@ -1292,6 +1287,11 @@
   "ContentItem-beaa16c2-9d46-42c5-9847-f18a74aef820": {
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=TIcpPpPlussaiDmNgOmEeoSQrmGtgeeqqEEqualeeqqEEqual",
     "date": "2026-12-08T09:03:00.000Z",
+    "resolvedAt": 0
+  },
+  "ContentItem-b8f5e2d8-a629-4312-934b-2eadedb5a5e5": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=LhNrFtDqo2jpPpPlussGROEkCZJTAeeqqEEqualeeqqEEqual",
+    "date": "2026-12-09T09:07:00.000Z",
     "resolvedAt": 0
   }
 }
