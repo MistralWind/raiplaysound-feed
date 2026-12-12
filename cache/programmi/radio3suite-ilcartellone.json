@@ -1,9 +1,4 @@
 {
-  "ContentItem-5d6f63f4-2f02-4c72-ae5e-7b7891107dd3": {
-    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=I6QbempPpPlussgmXMvYEdwOPP1UAeeqqEEqualeeqqEEqual",
-    "date": "2026-12-01T06:36:00.000Z",
-    "resolvedAt": 0
-  },
   "ContentItem-69ece9ab-2e56-43da-8f08-5b425f0c41b3": {
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=6fZwTCJyXistoNssSlashTqz4ougeeqqEEqualeeqqEEqual",
     "date": "2026-12-02T06:33:00.000Z",
@@ -42,6 +37,16 @@
   "ContentItem-317a6663-b2ea-466a-85ad-340d1a3513da": {
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=byvKXnbVhBY0MgVsMysIrweeqqEEqualeeqqEEqual",
     "date": "2026-12-09T06:33:00.000Z",
+    "resolvedAt": 0
+  },
+  "ContentItem-4868d72a-e3d4-44fd-89ec-fc2aff508755": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=UclVKWdMCDexkaJhW7smFQeeqqEEqualeeqqEEqual",
+    "date": "2026-12-11T06:32:00.000Z",
+    "resolvedAt": 0
+  },
+  "ContentItem-a76324ca-4cc9-42bb-b482-d66e595a1ff8": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=pPpPlussdEESJRNwBHEIVssSlash2k1AB2QeeqqEEqualeeqqEEqual",
+    "date": "2026-12-10T06:43:00.000Z",
     "resolvedAt": 0
   }
 }
