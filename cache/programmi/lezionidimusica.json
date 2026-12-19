@@ -408,5 +408,10 @@
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=x41SJcPwm590BOOlgczF6weeqqEEqualeeqqEEqual",
     "date": "2026-12-13T11:33:00.000Z",
     "resolvedAt": 0
+  },
+  "ContentItem-b61b960e-edea-4f37-9ab0-bd1a26ac4a78": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/31123670_1800.mp3",
+    "date": "2026-12-19T08:36:00.000Z",
+    "resolvedAt": 1797684042602
   }
 }
