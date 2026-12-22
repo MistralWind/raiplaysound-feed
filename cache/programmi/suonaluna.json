@@ -1,1 +1,12 @@
-{}
+{
+  "ContentItem-09730984-cdc1-443d-93ef-4d690a063c05": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=08M6qa5GKuIZbidZYKpKGgeeqqEEqualeeqqEEqual",
+    "date": "2026-12-22T13:44:00.000Z",
+    "resolvedAt": 0
+  },
+  "ContentItem-f178fbe0-291f-4ef1-9002-429c9c4a5f1c": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=PqJcrmpPpPlussa16pgj7udTCk0TQeeqqEEqualeeqqEEqual",
+    "date": "2026-12-21T09:57:00.000Z",
+    "resolvedAt": 0
+  }
+}
