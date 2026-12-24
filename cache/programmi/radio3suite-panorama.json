@@ -1808,5 +1808,10 @@
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut/31160260_1800.mp3",
     "date": "2026-12-23T19:44:00.000Z",
     "resolvedAt": 1798063347367
+  },
+  "ContentItem-a433423c-c459-4cab-b50e-f593b9e2a252": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=nA9mcREsN8AR7puyMljiQAeeqqEEqualeeqqEEqual",
+    "date": "2026-12-24T19:37:00.000Z",
+    "resolvedAt": 0
   }
 }
