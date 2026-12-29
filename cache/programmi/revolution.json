@@ -1023,5 +1023,10 @@
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=qqeyFiXrkxGsl7kCsOtQ4geeqqEEqualeeqqEEqual",
     "date": "2026-12-15T09:39:00.000Z",
     "resolvedAt": 0
+  },
+  "ContentItem-c983bc01-4c6d-4554-ac37-adf12549e812": {
+    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31196401_1800.mp3",
+    "date": "2026-12-29T20:48:00.000Z",
+    "resolvedAt": 1798577674636
   }
 }
