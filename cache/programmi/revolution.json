@@ -730,9 +730,9 @@
     "resolvedAt": 1798477709769
   },
   "ContentItem-c0ab48dc-7dc4-42a3-ae0a-a3843ccc23b1": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30507388_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30507388_1800.mp3",
     "date": "2026-10-05T18:01:00.000Z",
-    "resolvedAt": 1797341559572
+    "resolvedAt": 1798557701465
   },
   "ContentItem-632bb02a-7f8d-49a6-abca-427d9b36e4ba": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30517251_1800.mp3",
@@ -782,7 +782,7 @@
   "ContentItem-7fce4058-e920-4630-9f27-4703e28e78d7": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30626660_1800.mp3",
     "date": "2026-10-19T18:03:00.000Z",
-    "resolvedAt": 1797341558783
+    "resolvedAt": 1798557700594
   },
   "ContentItem-b7b4e277-70c7-4ce7-9e32-7bac07c6ea7e": {
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut/sound_cms/30633837.MP3",
@@ -827,7 +827,7 @@
   "ContentItem-bc00d88c-725c-4ba0-bfa9-d5e118b5a261": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30742924_1800.mp3",
     "date": "2026-11-02T19:00:00.000Z",
-    "resolvedAt": 1797341557935
+    "resolvedAt": 1798557699559
   },
   "ContentItem-6e78854e-de77-4022-abb4-0c8ed8fc0923": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30751813_1800.mp3",
@@ -875,9 +875,9 @@
     "resolvedAt": 1798292278333
   },
   "ContentItem-450546e6-cccf-43cb-8d28-13df83eb02a1": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30858779_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30858779_1800.mp3",
     "date": "2026-11-16T19:00:00.000Z",
-    "resolvedAt": 1797341557273
+    "resolvedAt": 1798557698603
   },
   "ContentItem-6b1a8665-bfe9-4553-9cb2-3d681bc45750": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30867474_1800.mp3",
@@ -920,9 +920,9 @@
     "resolvedAt": 1798292277869
   },
   "ContentItem-00864a69-77cb-40e2-a495-b6d7c0f5eac6": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30973170_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30973170_1800.mp3",
     "date": "2026-11-30T18:58:00.000Z",
-    "resolvedAt": 1797341556690
+    "resolvedAt": 1798557698244
   },
   "ContentItem-03e36970-5160-4734-85b9-1076b2215036": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/30982282_1800.mp3",
@@ -970,9 +970,9 @@
     "resolvedAt": 1798292277336
   },
   "ContentItem-d422f370-8faa-4ff7-91db-919639749bbd": {
-    "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31087675_1800.mp3",
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31087675_1800.mp3",
     "date": "2026-12-14T19:47:00.000Z",
-    "resolvedAt": 1797341556378
+    "resolvedAt": 1798557695906
   },
   "ContentItem-ddf2e406-61c8-4caa-bad7-f388443dd0ef": {
     "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31104653_1800.mp3",
@@ -1013,5 +1013,15 @@
     "mp3": "https://creativemedia4-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31189349_1800.mp3",
     "date": "2026-12-28T19:00:00.000Z",
     "resolvedAt": 1798490739366
+  },
+  "ContentItem-11a34e3c-fe11-4a43-b36d-c5aa7d120ee7": {
+    "mp3": "https://creativemedia3-rai-it.akamaized.net/podcastcdn/Rai/audiocut_Revolution/31190687_1800.mp3",
+    "date": "2026-12-25T06:55:00.000Z",
+    "resolvedAt": 1798557693898
+  },
+  "ContentItem-f3e8a5c3-f2df-4690-84f3-587a7aeefe1f": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=qqeyFiXrkxGsl7kCsOtQ4geeqqEEqualeeqqEEqual",
+    "date": "2026-12-15T09:39:00.000Z",
+    "resolvedAt": 0
   }
 }
