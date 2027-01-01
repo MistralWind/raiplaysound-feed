@@ -1293,5 +1293,10 @@
     "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=SxKGqcssSlashXcybGicDXAR3Y7geeqqEEqualeeqqEEqual",
     "date": "2026-12-31T09:08:00.000Z",
     "resolvedAt": 0
+  },
+  "ContentItem-1ba83353-cc60-4a72-b6c6-36b822230a63": {
+    "mp3": "https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=AssSlash6T0sCorw7d5eIrNssSlashNB5weeqqEEqualeeqqEEqual",
+    "date": "2027-01-01T09:02:00.000Z",
+    "resolvedAt": 0
   }
 }
